@@ -1,0 +1,24 @@
+type,rating,Content_Count
+Movie,G,41
+Movie,NC-17,3
+Movie,NR,75
+Movie,PG,287
+Movie,PG-13,490
+Movie,R,797
+Movie,TV-14,1427
+Movie,TV-G,126
+Movie,TV-MA,2062
+Movie,TV-PG,540
+Movie,TV-Y,131
+Movie,TV-Y7,139
+Movie,TV-Y7-FV,5
+Movie,UR,3
+TV Show,NR,4
+TV Show,R,2
+TV Show,TV-14,730
+TV Show,TV-G,94
+TV Show,TV-MA,1143
+TV Show,TV-PG,321
+TV Show,TV-Y,175
+TV Show,TV-Y7,194
+TV Show,TV-Y7-FV,1

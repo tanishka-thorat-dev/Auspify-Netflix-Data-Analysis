@@ -1,0 +1,42 @@
+
+AUSPIFY TECHNOLOGIES
+NETFLIX RELEASE YEAR TREND ANALYSIS REPORT
+
+1. DATASET OVERVIEW
+Total Original Records: 8790
+Records with Valid Release Years: 8790
+Years Analyzed: 74
+
+2. HIGHEST CONTENT RELEASE YEAR
+Year: 2018
+Number of Titles: 1146
+
+3. LOWEST CONTENT RELEASE YEAR
+Year: 1925
+Number of Titles: 1
+
+4. STRONGEST GROWTH YEAR
+release_year               1967
+Total_Content                 5
+Previous_Year_Content       1.0
+Content_Change              4.0
+Growth_Percentage         400.0
+Trend                    Growth
+
+5. BUSINESS INSIGHTS
+- Release year analysis shows how content is
+  distributed across different years.
+
+- Yearly comparisons help identify growth
+  and decline patterns.
+
+- Comparing Movies and TV Shows helps
+  understand differences in content trends.
+
+6. CONCLUSION
+This analysis examines Netflix content releases
+over time using yearly aggregation, trend
+identification and visualizations.
+
+Note: Release year represents the original
+content release year, not the Netflix date added.

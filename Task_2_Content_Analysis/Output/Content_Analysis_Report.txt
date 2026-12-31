@@ -1,0 +1,24 @@
+
+AUSPIFY TECHNOLOGIES
+NETFLIX CONTENT TYPE ANALYSIS REPORT
+
+1. DATASET OVERVIEW
+Total Content: 8790
+
+2. CONTENT DISTRIBUTION
+Movies: 6126
+TV Shows: 2664
+
+3. CONTENT PERCENTAGES
+Movies: 69.69%
+TV Shows: 30.31%
+
+4. KEY FINDINGS
+Dominant Content Type: Movies
+
+5. CONCLUSION
+The analysis compares the distribution of Movies
+and TV Shows in the Netflix dataset.
+
+Movies account for 69.69% of the catalogue,
+while TV Shows account for 30.31%.

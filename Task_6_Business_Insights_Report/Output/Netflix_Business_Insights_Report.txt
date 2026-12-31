@@ -1,0 +1,154 @@
+
+================================================================
+                 NETFLIX BUSINESS INSIGHTS REPORT
+================================================================
+
+1. EXECUTIVE SUMMARY
+--------------------
+This report analyzes the Netflix dataset to understand its
+content distribution, geographical presence, release trends,
+genres and content ratings.
+
+Total Titles Analyzed: 8790
+
+2. DATASET OVERVIEW
+-------------------
+Total Movies: 6126
+Total TV Shows: 2664
+Unique Country Entries: 86
+Unique Genres: 42
+Duplicate Records: 0
+Total Missing Values: 0
+
+3. CONTENT TYPE ANALYSIS
+------------------------
+Content_Type  Count
+       Movie   6126
+     TV Show   2664
+
+Movies Percentage: 69.69%
+TV Shows Percentage: 30.31%
+
+4. COUNTRY-WISE ANALYSIS
+------------------------
+Top 10 Countries:
+
+       Country  Content_Count
+ United States           3240
+         India           1057
+United Kingdom            638
+      Pakistan            421
+     Not Given            287
+        Canada            271
+         Japan            259
+   South Korea            214
+        France            213
+         Spain            182
+
+Highest Content Country: United States
+Country-Tagged Titles: 3240
+
+5. RELEASE YEAR TREND ANALYSIS
+------------------------------
+Latest Release Year: 2021
+Titles Released in Latest Year: 592
+
+Latest Release-Year Records:
+
+ release_year  Content_Count
+         2012            236
+         2013            286
+         2014            352
+         2015            555
+         2016            901
+         2017           1030
+         2018           1146
+         2019           1030
+         2020            953
+         2021            592
+
+6. GENRE ANALYSIS
+-----------------
+Most Common Genre: International Movies
+Genre Entries: 2752
+
+Top 10 Genres:
+
+                   Genre  Content_Count
+    International Movies           2752
+                  Dramas           2426
+                Comedies           1674
+  International TV Shows           1349
+           Documentaries            869
+      Action & Adventure            859
+               TV Dramas            762
+      Independent Movies            756
+Children & Family Movies            641
+         Romantic Movies            616
+
+7. CONTENT RATING ANALYSIS
+--------------------------
+Most Common Rating: TV-MA
+Titles with this Rating: 3205
+
+Rating Distribution:
+
+  Rating  Content_Count
+   TV-MA           3205
+   TV-14           2157
+   TV-PG            861
+       R            799
+   PG-13            490
+   TV-Y7            333
+    TV-Y            306
+      PG            287
+    TV-G            220
+      NR             79
+       G             41
+TV-Y7-FV              6
+   NC-17              3
+      UR              3
+
+8. KEY BUSINESS INSIGHTS
+------------------------
+1. Movie is the most common content type.
+2. United States has the highest number of country-tagged titles.
+3. International Movies is the most frequently listed genre.
+4. TV-MA is the most common content rating.
+5. 2021 is the latest release year in the dataset.
+6. Movies account for 69.69% of all titles.
+7. TV Shows account for 30.31% of all titles.
+
+9. BUSINESS RECOMMENDATIONS
+---------------------------
+1. Use content-type distribution to understand the balance
+   between Movies and TV Shows.
+
+2. Study country-wise content availability to identify
+   geographical strengths and possible expansion areas.
+
+3. Monitor release-year patterns to understand how the
+   dataset's content is distributed over time.
+
+4. Use genre analysis to identify frequently represented
+   content categories.
+
+5. Use rating analysis to understand the audience
+   classifications represented in the dataset.
+
+Note: These are analytical recommendations based on the
+available dataset. They do not establish actual viewer
+preferences, popularity, profitability or future demand.
+
+10. CONCLUSION
+--------------
+The analysis brings together content type, country,
+release-year, genre and rating information to provide
+a structured overview of the Netflix dataset.
+
+The interactive dashboard and exported analysis files
+support further exploration and business reporting.
+
+================================================================
+                    END OF REPORT
+================================================================

@@ -1,0 +1,98 @@
+
+=======================================================
+       NETFLIX CONTENT RATING & GENRE ANALYSIS
+=======================================================
+
+DATASET OVERVIEW
+----------------
+Total Netflix Titles: 8790
+Movies: 6126
+TV Shows: 2664
+
+CONTENT RATING ANALYSIS
+-----------------------
+Most Common Rating: TV-MA
+Number of Titles: 3205
+
+Complete Rating Distribution:
+  Rating  Content_Count
+   TV-MA           3205
+   TV-14           2157
+   TV-PG            861
+       R            799
+   PG-13            490
+   TV-Y7            333
+    TV-Y            306
+      PG            287
+    TV-G            220
+      NR             79
+       G             41
+TV-Y7-FV              6
+   NC-17              3
+      UR              3
+
+GENRE ANALYSIS
+--------------
+Most Common Genre: International Movies
+Number of Titles: 2752
+
+Top 10 Genres:
+                   Genre  Content_Count
+    International Movies           2752
+                  Dramas           2426
+                Comedies           1674
+  International TV Shows           1349
+           Documentaries            869
+      Action & Adventure            859
+               TV Dramas            762
+      Independent Movies            756
+Children & Family Movies            641
+         Romantic Movies            616
+
+RATING COMPARISON
+-----------------
+   type   rating  Content_Count
+  Movie        G             41
+  Movie    NC-17              3
+  Movie       NR             75
+  Movie       PG            287
+  Movie    PG-13            490
+  Movie        R            797
+  Movie    TV-14           1427
+  Movie     TV-G            126
+  Movie    TV-MA           2062
+  Movie    TV-PG            540
+  Movie     TV-Y            131
+  Movie    TV-Y7            139
+  Movie TV-Y7-FV              5
+  Movie       UR              3
+TV Show       NR              4
+TV Show        R              2
+TV Show    TV-14            730
+TV Show     TV-G             94
+TV Show    TV-MA           1143
+TV Show    TV-PG            321
+TV Show     TV-Y            175
+TV Show    TV-Y7            194
+TV Show TV-Y7-FV              1
+
+BUSINESS INSIGHTS
+-----------------
+1. TV-MA is the most frequently
+   appearing content rating in this dataset.
+
+2. International Movies is the most common genre
+   based on the genre entries in the dataset.
+
+3. Movies: 6126
+   TV Shows: 2664
+
+4. Rating distributions can help understand
+   how Netflix categorizes its content.
+
+5. Genre distribution can help identify
+   popular content categories.
+
+=======================================================
+                 END OF REPORT
+=======================================================

@@ -1,0 +1,50 @@
+
+AUSPIFY TECHNOLOGIES
+NETFLIX COUNTRY-WISE CONTENT ANALYSIS REPORT
+
+1. DATASET OVERVIEW
+Total Netflix Records: 8790
+Unique Countries Analyzed: 86
+Country-Content Associations: 8790
+
+2. TOP 10 CONTENT-PRODUCING COUNTRIES
+
+ Rank        country  Total_Content
+    1  United States           3240
+    2          India           1057
+    3 United Kingdom            638
+    4       Pakistan            421
+    5      Not Given            287
+    6         Canada            271
+    7          Japan            259
+    8    South Korea            214
+    9         France            213
+   10          Spain            182
+
+3. LEADING COUNTRY
+Country: United States
+Content Count: 3240
+
+4. TENTH RANKED COUNTRY
+Country: Spain
+Content Count: 182
+
+5. BUSINESS INSIGHTS
+
+- United States has the highest number of
+  Netflix titles in this dataset.
+
+- Country-wise analysis helps understand the
+  geographical distribution of Netflix content.
+
+- Comparing Movies and TV Shows across countries
+  helps identify differences in content availability.
+
+6. CONCLUSION
+
+The analysis identifies countries with the highest
+Netflix content representation and compares their
+Movie and TV Show distribution.
+
+This information can support geographical content
+analysis and business reporting.
